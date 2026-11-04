@@ -1,3 +1,10 @@
+budgie-desktop-environment (0.26.0) tenacious; urgency=medium
+
+  * Switch codename wallpaper for a development version for this
+    cycle.
+
+ -- David Mohammed <fossfreedom@ubuntu.com>  Wed, 04 Nov 2026 20:54:26 +0000
+
 budgie-desktop-environment (0.25.3) stonking; urgency=medium
 
   * replace development wallpaper with standard budgie + mascot
